@@ -1,0 +1,129 @@
+{
+  "banner": "READY,ENV_MONITOR,FreeRTOS-V11.3.3",
+  "cases": [
+    {
+      "id": "T01",
+      "scenario": "正常环境",
+      "passed": true,
+      "detail": "mask=0 level=0 knn=0",
+      "sequence": 5,
+      "tick": 84,
+      "label": 0,
+      "mask": 0,
+      "level": 0
+    },
+    {
+      "id": "T02",
+      "scenario": "高温",
+      "passed": true,
+      "detail": "mask=1 level=1 knn=1",
+      "sequence": 10,
+      "tick": 286,
+      "label": 1,
+      "mask": 1,
+      "level": 1
+    },
+    {
+      "id": "T03",
+      "scenario": "干燥",
+      "passed": true,
+      "detail": "mask=2 level=1 knn=2",
+      "sequence": 15,
+      "tick": 498,
+      "label": 2,
+      "mask": 2,
+      "level": 1
+    },
+    {
+      "id": "T04",
+      "scenario": "低光照",
+      "passed": true,
+      "detail": "mask=4 level=1 knn=4",
+      "sequence": 20,
+      "tick": 584,
+      "label": 4,
+      "mask": 4,
+      "level": 1
+    },
+    {
+      "id": "T05",
+      "scenario": "高温与干燥",
+      "passed": true,
+      "detail": "mask=3 level=2 knn=1",
+      "sequence": 25,
+      "tick": 674,
+      "label": 1,
+      "mask": 3,
+      "level": 2
+    },
+    {
+      "id": "T06",
+      "scenario": "恢复正常",
+      "passed": true,
+      "detail": "mask=0 level=0 knn=0",
+      "sequence": 30,
+      "tick": 870,
+      "label": 0,
+      "mask": 0,
+      "level": 0
+    },
+    {
+      "id": "T07",
+      "scenario": "潮湿",
+      "passed": true,
+      "detail": "mask=8 level=1 knn=3",
+      "sequence": 35,
+      "tick": 960,
+      "label": 3,
+      "mask": 8,
+      "level": 1
+    },
+    {
+      "id": "T08",
+      "scenario": "非法及超长帧",
+      "passed": true,
+      "detail": "rejected=3 and recovered",
+      "sequence": 40,
+      "tick": 1150,
+      "label": 0,
+      "mask": 0,
+      "level": 0
+    },
+    {
+      "id": "T09",
+      "scenario": "单次温度尖峰",
+      "passed": true,
+      "detail": "raw=790 filtered=250 mask=0",
+      "sequence": 41,
+      "tick": 1168,
+      "label": 0,
+      "mask": 0,
+      "level": 0
+    },
+    {
+      "id": "T10",
+      "scenario": "链路断流",
+      "passed": true,
+      "detail": "stale=1  tick=5000  stack_min=135 words",
+      "sequence": 42,
+      "tick": 1186,
+      "label": 0,
+      "mask": 0,
+      "level": 0
+    },
+    {
+      "id": "T11",
+      "scenario": "链路恢复",
+      "passed": true,
+      "detail": "stale=0  processed=43",
+      "sequence": 43,
+      "tick": 5072,
+      "label": 0,
+      "mask": 0,
+      "level": 0
+    }
+  ],
+  "confirmed_frames": 43,
+  "rejected_frames": 3,
+  "minimum_free_stack_words": 135
+}
